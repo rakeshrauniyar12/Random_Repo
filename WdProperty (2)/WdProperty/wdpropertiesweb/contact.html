@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Mirrored from crazycafe.net/html/light-house/contact-v1.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Jul 2025 06:20:42 GMT -->
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- FAVICON -->
+    <link rel="icon" href="assets/img/favicon.png" />
+    <!-- TITLE -->
+    <title>Contact</title>
+    <!-- bootstrap.min.css -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- font-awesome.min.css -->
+    <link
+      href="assets/css/material-design-iconic-font.min.css"
+      rel="stylesheet"
+    />
+    <!-- slicknav.min.css -->
+    <link href="assets/css/slicknav.min.css" rel="stylesheet" />
+    <!-- nice select -->
+    <link href="assets/css/nice-select.css" rel="stylesheet" />
+    <!-- magnific popup.css -->
+    <link href="assets/css/magnific-popup.css" rel="stylesheet" />
+    <!-- owl.css -->
+    <link href="assets/css/slick.css" rel="stylesheet" />
+    <!-- animate.min.css -->
+    <link href="assets/css/animate.min.css" rel="stylesheet" />
+    <!-- style.css -->
+    <link href="style.css" rel="stylesheet" />
+    <!-- responsive.css -->
+    <link href="assets/css/responsive.css" rel="stylesheet" />
+    <style>
+      #contactForm input[type="submit"] {
+        color: #ffffff;
+        background-color: #000000;
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        border-radius: 4px;
+      }
+
+      /* Hover state for the submit button */
+      #contactForm input[type="submit"]:hover {
+        background-color: grey;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!--  header area start -->
+    <div class="header-area">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3 col-lg-2">
+            <div class="logo">
+              <a href="index.html"
+                ><img src="images/logo.png" alt="WD Property Logo"
+              /></a>
+            </div>
+            <div class="responsive_menu"></div>
+          </div>
+          <div class="col-lg-6 offset-lg-1 col-md-6">
+            <div class="mainmenu-area">
+              <ul>
+                <li>
+                  <a href="index.html">Home</a>
+                </li>
+                <li>
+                  <a href="about.html">About</a>
+                </li>
+                <li>
+                  <a href="projects.html">Projects</a>
+                </li>
+                <li>
+                  <a href="contact.html">Contact</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-3 text-right">
+            <div class="header-btn">
+              <a class="header-global-btn" href="#">Get In Touch</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="quoteModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h3>GET IN TOUCH</h3>
+        <form id="modalContactForm">
+          <div class="form-group">
+            <label for="modalName">Your Name*</label>
+            <input
+              type="text"
+              id="modalName"
+              name="name"
+              placeholder="Enter Your Name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="modalPhone">Mobile*</label>
+            <input
+              type="tel"
+              id="modalPhone"
+              name="phone"
+              placeholder="Your Mobile"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="modalEmail">Your Email*</label>
+            <input
+              type="email"
+              id="modalEmail"
+              name="email"
+              placeholder="Enter Your Email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="modalPropertyType">Property Type*</label>
+            <select id="modalPropertyType" name="propertyType" required>
+              <option value="" disabled selected>Select Property Type</option>
+              <option value="Residential Apartments">
+                Residential Apartments
+              </option>
+              <option value="Residential Plots">Residential Plots</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="modalMessage">Message*</label>
+            <textarea
+              id="modalMessage"
+              name="message"
+              placeholder="Enter your message (max 250 words)"
+              maxlength="1500"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+      </div>
+    </div>
+
+    <!--  bradcamp area start -->
+    <div class="bread-camp-area">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="breadcamp-title">
+              <h1>Contact</h1>
+              <h4><a href="index.html">Home</a> / Contact</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  bradcamp area end -->
+    <!--  contact v1 area start -->
+    <div class="contact-v1-area section-padding">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 col-md-6 wow fadeInLeft">
+            <div class="single-property-contact cfs2">
+              <h4 class="single-properties-title-cs">Send us a message</h4>
+              <form id="contactForm">
+                <div class="row">
+                  <div class="col-md-12 col-lg-6">
+                    <span>Your Name (required)</span>
+                    <input type="text" name="name" id="name" required />
+                  </div>
+                  <div class="col-md-12 col-lg-6">
+                    <span>Your Email (required)</span>
+                    <input type="email" name="email" id="email" required />
+                  </div>
+                </div>
+                <span>Subject</span>
+                <input type="text" name="subject" id="subject" />
+                <span>Your Message</span>
+                <textarea name="message" id="message"></textarea>
+                <div
+                  id="formMessage"
+                  style="display: none; margin-bottom: 15px"
+                ></div>
+                <input type="submit" value="Send message" />
+              </form>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 wow fadeInRight">
+            <h3 class="contact-v1-rught-title">Get in touch</h3>
+            <div class="contact-v1-right">
+              <div class="contact-v1-right-single">
+                <span class="contact-v1-icon"
+                  ><i class="zmdi zmdi-home"></i
+                ></span>
+                <div class="contact-right-v1-text">
+                  <h5>Office Address</h5>
+                  <p>
+                    5th Floor, Wood Haven Apartments, 6, 1st Cross, D'Costa
+                    Layout, Cooke Town, Bangalore - 560 005
+                  </p>
+                </div>
+              </div>
+              <div class="contact-v1-right-single">
+                <span class="contact-v1-icon"
+                  ><a href="tel:2834429619"><i class="zmdi zmdi-phone"></i></a
+                ></span>
+                <div class="contact-right-v1-text">
+                  <h5>Phone Number</h5>
+                  <a href="#">+91 88844 40842 | 98450 47781</a>
+                </div>
+              </div>
+              <div class="contact-v1-right-single">
+                <span class="contact-v1-icon"
+                  ><a href="mailto:huel.simone@hotmail.com"
+                    ><i class="zmdi zmdi-email"></i></a
+                ></span>
+                <div class="contact-right-v1-text">
+                  <h5>Email Address</h5>
+                  <a href="mailto:wdproperties13@gmail.com"
+                    >wdproperties13@gmail.com
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  contact v1 area end -->
+    <!--  footer widget area start -->
+    <div class="footer-widget-area wow fadeInUp">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 col-md-3">
+            <div class="widget-left">
+              <a href="index.html"
+                ><img src="images/logo.png" alt="WD Property Logo"
+              /></a>
+              <p>
+                WD Property has been shaping Bangalore's skyline since 2013 with
+                premium residential apartments and plotted developments. Our
+                focus is on quality construction, timely delivery, and customer
+                satisfaction.
+              </p>
+              <!-- <a href="#"><i class="zmdi zmdi-facebook"></i></a>
+              <a href="#"><i class="zmdi zmdi-twitter"></i></a>
+              <a href="#"><i class="zmdi zmdi-linkedin"></i></a>
+              <a href="#"><i class="zmdi zmdi-instagram"></i></a> -->
+            </div>
+          </div>
+          <div class="col-md-2">
+            <div class="footer-single-widget">
+              <h4 class="widget-title">Quick Links</h4>
+              <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="projects.html">Our Projects</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4">
+            <div class="footer-single-widget-cta">
+              <h4 class="widget-title">Contact Us</h4>
+              <a href="mailto:wdproperties13@gmail.com"
+                ><i class="zmdi zmdi-email"></i>wdproperties13@gmail.com
+              </a>
+              <a href="#"
+                ><i class="zmdi zmdi-phone"></i>+91 88844 40842 | 98450 47781</a
+              >
+              <a href="https://goo.gl/maps/An4KRWRfrcWAVTBX6"
+                ><i class="zmdi zmdi-home"></i>5th Floor, Wood Haven Apartments,
+                6, 1st Cross, D'Costa Layout, Cooke Town, Bangalore - 560 005</a
+              >
+              <span class="widget-content"> </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom-area">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-12 text-center">
+              <p>© Copyright 2023 WD Property. All Rights Reserved.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  footer widget area end -->
+    <!-- jquery.js -->
+    <script src="assets/js/jquery.js"></script>
+    <!-- jquery.popper.min.js -->
+    <script src="assets/js/popper.min.js"></script>
+    <!-- bootstrap.min.js -->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!-- jquery.slicknav.min.js -->
+    <script src="assets/js/jquery.slicknav.min.js"></script>
+    <!-- nice select.js -->
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <!-- jquery.magnific.min.js -->
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <!-- jquery.owl.min.js -->
+    <script src="assets/js/slick.min.js"></script>
+    <!-- jquery.wow.min.js -->
+    <script src="assets/js/wow.min.js"></script>
+    <!-- main.js -->
+    <script src="assets/js/main.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const contactForm = document.getElementById("contactForm");
+        const formMessage = document.getElementById("formMessage");
+
+        contactForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          // Show loading state
+          const submitBtn = contactForm.querySelector('input[type="submit"]');
+          const originalBtnText = submitBtn.value;
+          submitBtn.value = "Sending...";
+          submitBtn.disabled = true;
+
+          // Prepare form data
+          const formData = {
+            name: document.getElementById("name").value,
+            email: document.getElementById("email").value,
+            subject: document.getElementById("subject").value,
+            message: document.getElementById("message").value,
+          };
+
+          // Send to API
+          const api="http://localhost:8081"
+          // const api="https://wdpropertiesapi.onrender.com"
+          fetch(`${api}/api/contact`, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify(formData),
+          })
+            .then((response) => {
+              if (!response.ok) {
+                throw new Error("Network response was not ok");
+              }
+              return response.json();
+            })
+            .then((data) => {
+              // Show success message
+              formMessage.style.display = "block";
+              formMessage.style.color = "green";
+              formMessage.textContent =
+                "Thank you! Your message has been sent successfully.";
+              contactForm.reset();
+            })
+            .catch((error) => {
+              // Show error message
+              formMessage.style.display = "block";
+              formMessage.style.color = "red";
+              formMessage.textContent =
+                "There was a problem sending your message. Please try again later.";
+              console.error("Error:", error);
+            })
+            .finally(() => {
+              // Reset button state
+              submitBtn.value = originalBtnText;
+              submitBtn.disabled = false;
+
+              // Hide message after 5 seconds
+              setTimeout(() => {
+                formMessage.style.display = "none";
+              }, 5000);
+            });
+        });
+      });
+    </script>
+
+    <script>
+      // Update the header button to show modal instead of navigating
+      document
+        .querySelector(".header-global-btn")
+        .addEventListener("click", function (e) {
+          e.preventDefault();
+          document.getElementById("quoteModal").style.display = "block";
+        });
+
+      // Close modal when clicking X
+      document
+        .querySelector(".close-modal")
+        .addEventListener("click", function () {
+          document.getElementById("quoteModal").style.display = "none";
+        });
+
+      // Close modal when clicking outside
+      window.addEventListener("click", function (e) {
+        if (e.target == document.getElementById("quoteModal")) {
+          document.getElementById("quoteModal").style.display = "none";
+        }
+      });
+
+      document
+        .getElementById("modalContactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          // Get form values
+          const name = document.getElementById("modalName").value;
+          const email = document.getElementById("modalEmail").value;
+          const subject = document.getElementById("modalSubject").value;
+          const message = document.getElementById("modalMessage").value;
+
+          // Basic validation
+          if (!name || !email || !message) {
+            alert("Please fill in all required fields");
+            return;
+          }
+
+          // Create the data object to send
+          const formData = {
+            name: name,
+            email: email,
+            subject: subject,
+            message: message,
+          };
+
+          fetch("http://localhost:8080/api/contact", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify(formData),
+          })
+            .then((response) => {
+              if (!response.ok) {
+                throw new Error("Network response was not ok");
+              }
+              return response.json();
+            })
+            .then((data) => {
+              alert(
+                "Thank you for your message! We will get back to you soon."
+              );
+              this.reset();
+              document.getElementById("quoteModal").style.display = "none";
+            })
+            .catch((error) => {
+              alert(
+                "There was an error submitting your message. Please try again."
+              );
+            });
+        });
+    </script>
+  </body>
+
+  <!-- Mirrored from crazycafe.net/html/light-house/contact-v1.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 07 Jul 2025 06:20:42 GMT -->
+</html>

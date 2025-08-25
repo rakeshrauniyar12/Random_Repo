@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- FAVICON -->
+    <link rel="icon" href="assets/img/favicon.png" />
+    <!-- TITLE -->
+    <title>Home - WD Property</title>
+    <!-- bootstrap.min.css -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- font-awesome.min.css -->
+    <link
+      href="assets/css/material-design-iconic-font.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <!-- slicknav.min.css -->
+    <link href="assets/css/slicknav.min.css" rel="stylesheet" />
+    <!-- nice select -->
+    <link href="assets/css/nice-select.css" rel="stylesheet" />
+    <!-- magnific popup.css -->
+    <link href="assets/css/magnific-popup.css" rel="stylesheet" />
+    <!-- owl.css -->
+    <link href="assets/css/owl.carousel.css" rel="stylesheet" />
+    <!-- animate.min.css -->
+    <link href="assets/css/animate.min.css" rel="stylesheet" />
+    <!-- style.css -->
+    <link href="style.css" rel="stylesheet" />
+    <!-- responsive.css -->
+    <link href="assets/css/responsive.css" rel="stylesheet" />
+    <style>
+      @media (max-width: 767px) {
+        #apartments-slider .featured-single-slide,
+        #plots-slider .featured-single-slide {
+          width: 100% !important;
+          min-width: 100% !important;
+          flex: 0 0 100% !important;
+          margin-right: 0 !important;
+          margin-bottom: 30px !important;
+          float: none !important;
+        }
+
+        .recent-properties-slide {
+          display: block !important;
+          overflow: visible !important;
+          white-space: normal !important;
+          gap: 20px;
+        }
+
+        .recent-properties-slide > div {
+          display: block !important;
+          width: 100% !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!--  header area start -->
+    <div class="header-area">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3 col-lg-2">
+            <div class="logo">
+              <a href="index.html"
+                ><img src="images/logo.png" alt="WD Property Logo"
+              /></a>
+            </div>
+            <div class="responsive_menu"></div>
+          </div>
+          <div class="col-lg-6 offset-lg-1 col-md-6">
+            <div class="mainmenu-area">
+              <ul>
+                <li>
+                  <a href="index.html">Home</a>
+                </li>
+                <li>
+                  <a href="about.html">About</a>
+                </li>
+                <li>
+                  <a href="projects.html">Projects</a>
+                </li>
+                <li>
+                  <a href="contact.html">Contact</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-3 text-right">
+            <div class="header-btn">
+              <a class="header-global-btn" href="#">Get In Touch</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  header area end -->
+
+    <div id="quoteModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h3>GET IN TOUCH</h3>
+        <form id="modalContactForm">
+          <div class="form-group">
+            <label for="modalName">Your Name*</label>
+            <input
+              type="text"
+              id="modalName"
+              name="name"
+              placeholder="Enter Your Name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="modalPhone">Mobile*</label>
+            <input
+              type="tel"
+              id="modalPhone"
+              name="phone"
+              placeholder="Your Mobile"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="modalEmail">Your Email*</label>
+            <input
+              type="email"
+              id="modalEmail"
+              name="email"
+              placeholder="Enter Your Email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="modalPropertyType">Property Type*</label>
+            <select id="modalPropertyType" name="propertyType" required>
+              <option value="" disabled selected>Select Property Type</option>
+              <option value="Residential Apartments">
+                Residential Apartments
+              </option>
+              <option value="Residential Plots">Residential Plots</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="modalMessage">Message*</label>
+            <textarea
+              id="modalMessage"
+              name="message"
+              placeholder="Enter your message (max 250 words)"
+              maxlength="1500"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+      </div>
+    </div>
+
+    <!--  hero area start -->
+    <div class="slider-container">
+      <div id="slider-content"></div>
+
+      <div class="slider-controls">
+        <button class="slider-btn prev-btn">
+          <i class="fa fa-chevron-left"></i>
+        </button>
+        <button class="slider-btn next-btn">
+          <i class="fa fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <div class="slider-indicators"></div>
+    </div>
+
+    <div class="featured-area section-padding">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 wow fadeInLeft">
+            <div class="featured-left-text">
+              <h2>Featured Projects</h2>
+              <p>
+                WD Property has been shaping Bangalore's skyline since 2013 with
+                premium residential apartments and plotted developments. Our
+                projects are known for their high-quality construction, timely
+                delivery, and customer satisfaction.
+              </p>
+              <a href="projects.html" class="featured-btn">View All Projects</a>
+            </div>
+          </div>
+          <div class="col-md-8 wow fadeInright">
+            <div class="featured-slide" id="featured-projects"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  featured area end -->
+
+    <!--  recent project area start -->
+    <div class="recent-properties">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 text-center wow fadeInUp">
+            <div class="section-title">
+              <h2>Residential Apartments</h2>
+              <p>
+                Our residential apartments combine modern aesthetics with
+                structural quality, offering<br />
+                comfortable living spaces in prime locations across Bangalore.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="recent-properties-slide" id="apartments-slider"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  recent project area end -->
+
+    <!--  recent project area start -->
+    <div class="recent-properties">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 text-center wow fadeInUp">
+            <div class="section-title">
+              <h2>Residential Plots</h2>
+              <p>
+                Our plotted developments offer premium residential plots in
+                well-planned<br />
+                communities with excellent connectivity and amenities.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="recent-properties-slide" id="plots-slider"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  recent project area end -->
+
+    <!-- testimonial bottom area start -->
+    <div class="home3-testimonial">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 text-center">
+            <div class="section-title cta66">
+              <h2>Testimonial</h2>
+            </div>
+          </div>
+        </div>
+        <div class="row" id="testimonials-container"></div>
+      </div>
+    </div>
+    <!--  testimonial bottom area end -->
+
+    <!--  footer widget area start -->
+    <div class="footer-widget-area wow fadeInUp">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 col-md-3">
+            <div class="widget-left">
+              <a href="index.html"
+                ><img src="images/logo.png" alt="WD Property Logo"
+              /></a>
+              <p>
+                WD Property has been shaping Bangalore's skyline since 2013 with
+                premium residential apartments and plotted developments. Our
+                focus is on quality construction, timely delivery, and customer
+                satisfaction.
+              </p>
+              <!-- <a href="#"><i class="zmdi zmdi-facebook"></i></a>
+              <a href="#"><i class="zmdi zmdi-twitter"></i></a>
+              <a href="#"><i class="zmdi zmdi-linkedin"></i></a>
+              <a href="#"><i class="zmdi zmdi-instagram"></i></a> -->
+            </div>
+          </div>
+          <div class="col-md-2">
+            <div class="footer-single-widget">
+              <h4 class="widget-title">Quick Links</h4>
+              <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="projects.html">Our Projects</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4">
+            <div class="footer-single-widget-cta">
+              <h4 class="widget-title">Contact Us</h4>
+              <a href="mailto:wdproperties13@gmail.com"
+                ><i class="zmdi zmdi-email"></i>wdproperties13@gmail.com
+              </a>
+              <a href="#"
+                ><i class="zmdi zmdi-phone"></i>+91 88844 40842 | 98450 47781</a
+              >
+              <a href="https://goo.gl/maps/An4KRWRfrcWAVTBX6"
+                ><i class="zmdi zmdi-home"></i>5th Floor, Wood Haven Apartments,
+                6, 1st Cross, D'Costa Layout, Cooke Town, Bangalore - 560 005</a
+              >
+              <span class="widget-content"> </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom-area">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-12 text-center">
+              <p>© Copyright 2023 WD Property. All Rights Reserved.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  footer widget area end -->
+    <!-- jquery.js -->
+    <script src="assets/js/jquery.js"></script>
+    <!-- jquery.popper.min.js -->
+    <script src="assets/js/popper.min.js"></script>
+    <!-- bootstrap.min.js -->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!-- jquery.slicknav.min.js -->
+    <script src="assets/js/jquery.slicknav.min.js"></script>
+    <!-- nice select.js -->
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <!-- jquery.magnific.min.js -->
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <!-- jquery.owl.min.js -->
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <!-- jquery.wow.min.js -->
+    <script src="assets/js/wow.min.js"></script>
+    <!-- main.js -->
+    <script src="assets/js/main.js"></script>
+
+    <script>
+      // API endpoints
+      //const API_BASE = "https://wdpropertiesapi.onrender.com/api";
+      const API_BASE = "http://localhost:8081/api";
+      const API_BASE_2 = "http://localhost:8081";
+    //  const API_BASE_2 = "https://wdpropertiesapi.onrender.com";
+      const SLIDER_API = `${API_BASE}/slider`;
+      const PROJECTS_API = `${API_BASE}/project`;
+      const TESTIMONIALS_API = `${API_BASE}/testimonial`;
+      const CONTACT_API = `${API_BASE}/contact`;
+
+      // DOM elements
+      const sliderContent = document.getElementById("slider-content");
+      const sliderIndicators = document.querySelector(".slider-indicators");
+      const featuredProjectsContainer =
+        document.getElementById("featured-projects");
+      const apartmentsSlider = document.getElementById("apartments-slider");
+      const plotsSlider = document.getElementById("plots-slider");
+      const testimonialsContainer = document.getElementById(
+        "testimonials-container"
+      );
+      // const contactForm = document.getElementById("contactForm");
+      const modalContactForm = document.getElementById("modalContactForm");
+      const getInTouchBtn = document.querySelector(".header-global-btn");
+      const quoteModal = document.getElementById("quoteModal");
+      const closeModal = document.querySelector(".close-modal");
+
+      // Slider functionality
+      let currentSlide = 0;
+      let slides = [];
+      let slideInterval;
+
+      function initSlider(data) {
+        sliderContent.innerHTML = "";
+        sliderIndicators.innerHTML = "";
+
+        data.forEach((slide, index) => {
+          // Create slide
+          const slideElement = document.createElement("div");
+          slideElement.className = `slide ${index === 0 ? "active" : ""}`;
+          const imgElement = document.createElement("img");
+          imgElement.src = `${API_BASE_2}${slide.sliderImage}`;
+          imgElement.alt = slide.title;
+
+          const contentDiv = document.createElement("div");
+          contentDiv.className = "slide-content";
+          contentDiv.innerHTML = `
+        <h2>${slide.title}</h2>
+        <p>${slide.subtitle}</p>
+        <div class="slide-btnDiv">
+          <a href="projects.html" class="slide-btn">View Projects</a>
+        </div>
+      `;
+
+          slideElement.appendChild(imgElement);
+          slideElement.appendChild(contentDiv);
+          sliderContent.appendChild(slideElement);
+
+          // Create indicator
+          const indicator = document.createElement("div");
+          indicator.className = `indicator ${index === 0 ? "active" : ""}`;
+          indicator.dataset.index = index;
+          indicator.addEventListener("click", () => goToSlide(index));
+          sliderIndicators.appendChild(indicator);
+        });
+
+        slides = document.querySelectorAll(".slide");
+
+        // Initialize slider controls
+        document
+          .querySelector(".prev-btn")
+          .addEventListener("click", prevSlide);
+        document
+          .querySelector(".next-btn")
+          .addEventListener("click", nextSlide);
+
+        startSlider();
+      }
+
+      function showSlide(index) {
+        slides.forEach((slide, i) => {
+          slide.classList.toggle("active", i === index);
+        });
+
+        const indicators = document.querySelectorAll(".indicator");
+        indicators.forEach((indicator, i) => {
+          indicator.classList.toggle("active", i === index);
+        });
+
+        currentSlide = index;
+      }
+
+      function nextSlide() {
+        const nextIndex = (currentSlide + 1) % slides.length;
+        showSlide(nextIndex);
+      }
+
+      function prevSlide() {
+        const prevIndex = (currentSlide - 1 + slides.length) % slides.length;
+        showSlide(prevIndex);
+      }
+
+      function goToSlide(index) {
+        stopSlider();
+        showSlide(index);
+        startSlider();
+      }
+
+      function startSlider() {
+        stopSlider();
+        slideInterval = setInterval(nextSlide, 5000);
+      }
+
+      function stopSlider() {
+        clearInterval(slideInterval);
+      }
+
+      // Featured Projects Slider
+      function initFeaturedSlider(projects) {
+        const featuredContainer = document.getElementById("featured-projects");
+        const featuredProjects = projects;
+
+        // Create slider container
+        featuredContainer.innerHTML = `
+    <div class="featured-slide-container"></div>
+    <div class="featured-slide-nav">
+      <button class="featured-prev-btn"><i class="fa fa-chevron-left"></i></button>
+      <button class="featured-next-btn"><i class="fa fa-chevron-right"></i></button>
+    </div>
+  `;
+
+        const slideContainer = featuredContainer.querySelector(
+          ".featured-slide-container"
+        );
+
+        // Create slides
+        featuredProjects.forEach((project) => {
+          const slide = document.createElement("div");
+          slide.className = "featured-single-slide";
+          slide.innerHTML = `
+      <img src="${API_BASE_2}${project.thumbnailImage}" alt="${
+            project.projectName
+          }" />
+      <div class="featured-slide-text">
+        <h4>${project.projectName}</h4>
+        <p><i class="zmdi zmdi-pin"></i> ${project.location}</p>
+        <span class="featured-price">${project.status}</span>
+        <br />
+        <span class="featured-details">
+          <span>Type: ${project.typeOfProject}</span>
+          <span>Units: ${project.units}</span>
+          <span>Status: ${project.availabilityStatus}</span>
+        </span>
+        <br />
+        <span class="calender-cta">
+          <i class="zmdi zmdi-calendar-note"></i> ${
+            project.completionDate.split("T")[0]
+          }
+        </span>
+        <a href="project-detail.html?project=${project.projectName
+          .replace(/\s+/g, "-")
+          .toUpperCase()}" class="featured-btn-cta">Details</a>
+      </div>
+    `;
+          slideContainer.appendChild(slide);
+        });
+
+        // Slider functionality
+        const slides = featuredContainer.querySelectorAll(
+          ".featured-single-slide"
+        );
+        const prevBtn = featuredContainer.querySelector(".featured-prev-btn");
+        const nextBtn = featuredContainer.querySelector(".featured-next-btn");
+        let currentIndex = 0;
+        let slideInterval;
+
+        // Calculate how many slides we need to show (2 at a time)
+        const slidesToShow = 2;
+        const totalSlides = slides.length;
+        const totalSteps = Math.ceil(totalSlides / slidesToShow);
+
+        function updateSlider() {
+          const offset = -currentIndex * 100;
+          slideContainer.style.transform = `translateX(${offset}%)`;
+        }
+
+        function nextSlide() {
+          if (currentIndex < totalSteps - 1) {
+            currentIndex++;
+          } else {
+            currentIndex = 0; // Loop back to start
+          }
+          updateSlider();
+        }
+
+        function prevSlide() {
+          if (currentIndex > 0) {
+            currentIndex--;
+          } else {
+            currentIndex = totalSteps - 1; // Loop to end
+          }
+          updateSlider();
+        }
+
+        // Navigation events
+        nextBtn.addEventListener("click", () => {
+          clearInterval(slideInterval);
+          nextSlide();
+          startSlider();
+        });
+
+        prevBtn.addEventListener("click", () => {
+          clearInterval(slideInterval);
+          prevSlide();
+          startSlider();
+        });
+
+        function startSlider() {
+          slideInterval = setInterval(nextSlide, 3000);
+        }
+
+        // Initialize slider
+        updateSlider();
+        startSlider();
+
+        // Pause on hover
+        featuredContainer.addEventListener("mouseenter", () => {
+          clearInterval(slideInterval);
+        });
+
+        featuredContainer.addEventListener("mouseleave", () => {
+          startSlider();
+        });
+      }
+      function loadProjects() {
+        fetch(PROJECTS_API)
+          .then((response) => response.json())
+          .then((data) => {
+            if (data.success) {
+              const projects = data.data;
+              initFeaturedSlider(projects);
+
+              // Apartments
+              const apartments = projects.filter(
+                (p) => p.typeOfProject === "Apartments"
+              );
+              apartmentsSlider.innerHTML = apartments
+                .map(
+                  (apartment) => `
+            <div class="featured-single-slide">
+              <div class="recent-properties-img">
+                <img src="${API_BASE_2}${apartment.thumbnailImage}" alt="${
+                    apartment.projectName
+                  }" />
+              </div>
+              <div class="featured-slide-text cta">
+                <h4>${apartment.projectName}</h4>
+                <p><i class="zmdi zmdi-pin"></i> ${apartment.location}</p>
+                <span class="featured-price">${apartment.status}</span>
+                <br />
+                <span class="featured-details">
+                  <span>Type: ${apartment.typeOfProject}</span>
+                  <span>Units: ${apartment.units}</span>
+                  <span>Status: ${apartment.availabilityStatus}</span>
+                </span>
+                <br />
+                <hr />
+                <span class="calender-cta">
+                  <i class="zmdi zmdi-calendar-note"></i> ${
+                    apartment.completionDate.split("T")[0]
+                  }
+                </span>
+                <a href="project-detail.html?project=${apartment.projectName
+                  .replace(/\s+/g, "-")
+                  .toUpperCase()}" class="featured-btn-cta">Details</a>
+              </div>
+            </div>
+          `
+                )
+                .join("");
+
+              // Plots
+              const plots = projects.filter((p) => p.typeOfProject === "Plots");
+              plotsSlider.innerHTML = plots
+                .map(
+                  (plot) => `
+            <div class="featured-single-slide">
+              <div class="recent-properties-img">
+                <img src="${API_BASE_2}${plot.thumbnailImage}" alt="${
+                    plot.projectName
+                  }" />
+              </div>
+              <div class="featured-slide-text cta">
+                <h4>${plot.projectName}</h4>
+                <p><i class="zmdi zmdi-pin"></i> ${plot.location}</p>
+                <span class="featured-price">${plot.status}</span>
+                <br />
+                <span class="featured-details">
+                  <span>Type: ${plot.typeOfProject}</span>
+                  <span>Total: ${plot.units}</span>
+                </span>
+                <br />
+                <hr />
+                <span class="calender-cta">
+                  <i class="zmdi zmdi-calendar-note"></i> ${
+                    plot.completionDate.split("T")[0]
+                  }
+                </span>
+                <a href="project-detail.html?project=${plot.projectName
+                  .replace(/\s+/g, "-")
+                  .toUpperCase()}" class="featured-btn-cta">Details</a>
+              </div>
+            </div>
+          `
+                )
+                .join("");
+            } else {
+              console.error("Failed to load projects");
+            }
+          })
+          .catch((error) => {
+            console.error("Error loading projects:", error);
+          });
+      }
+
+      // Load testimonials
+      function loadTestimonials() {
+        fetch(TESTIMONIALS_API)
+          .then((response) => response.json())
+          .then((data) => {
+            if (data.success) {
+              renderTestimonials(data.data);
+            } else {
+              console.error("Failed to load testimonials");
+            }
+          })
+          .catch((error) => {
+            console.error("Error loading testimonials:", error);
+          });
+      }
+
+      function renderTestimonials(testimonials) {
+        testimonialsContainer.innerHTML = testimonials
+          .map(
+            (testimonial) => `
+        <div class="col-md-6">
+          <div class="section-testimonial-single">
+            <div class="home3-testimonial-single-slide cta text-center">
+              <img src="${API_BASE_2}${testimonial.image}" alt="${testimonial.name}" />
+              <h4>${testimonial.name}</h4>
+              <p>${testimonial.message}</p>
+            </div>
+          </div>
+        </div>
+      `
+          )
+          .join("");
+      }
+
+      // Contact form handling
+      function handleFormSubmit(form, e) {
+        e.preventDefault();
+
+        const formData = {
+          name: form.querySelector('[name="name"]').value,
+          email: form.querySelector('[name="email"]').value,
+          subject: form.querySelector('[name="subject"]')?.value || "",
+          message: form.querySelector('[name="message"]').value,
+        };
+
+        fetch(CONTACT_API, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(formData),
+        })
+          .then((response) => response.json())
+          .then((data) => {
+            alert("Thank you for your message! We will get back to you soon.");
+            form.reset();
+            if (form === modalContactForm) {
+              quoteModal.style.display = "none";
+            }
+          })
+          .catch((error) => {
+            console.error("Error submitting form:", error);
+            alert(
+              "There was an error submitting your message. Please try again."
+            );
+          });
+      }
+
+      // Modal handling
+      getInTouchBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        quoteModal.style.display = "block";
+      });
+
+      closeModal.addEventListener("click", () => {
+        quoteModal.style.display = "none";
+      });
+
+      window.addEventListener("click", (e) => {
+        if (e.target === quoteModal) {
+          quoteModal.style.display = "none";
+        }
+      });
+
+      // Form submission
+      // contactForm.addEventListener("submit", (e) =>
+      //   handleFormSubmit(contactForm, e)
+      // );
+      modalContactForm.addEventListener("submit", (e) =>
+        handleFormSubmit(modalContactForm, e)
+      );
+
+      // Initialize page
+      document.addEventListener("DOMContentLoaded", () => {
+        // Load slider data
+        fetch(SLIDER_API)
+          .then((response) => response.json())
+          .then((data) => {
+            if (data.success) {
+              initSlider(data.data);
+            } else {
+              console.error("Failed to load slider data");
+            }
+          })
+          .catch((error) => {
+            console.error("Error loading slider data:", error);
+          });
+
+        // Load other data
+        loadProjects();
+        loadTestimonials();
+      });
+
+      // jQuery for other sliders
+      $(document).ready(function () {
+        // Remove conflicting owlCarousel initialization if it exists
+        if (typeof $.fn.owlCarousel !== "undefined") {
+          $.fn.owlCarousel = undefined;
+        }
+
+        const slides = $(".slide");
+        const indicators = $(".indicator");
+        let currentSlide = 0;
+        let slideInterval;
+
+        function showSlide(index) {
+          // Handle wrap-around for continuous sliding
+          if (index >= slides.length) {
+            currentSlide = 0;
+          } else if (index < 0) {
+            currentSlide = slides.length - 1;
+          } else {
+            currentSlide = index;
+          }
+
+          slides.removeClass("active");
+          slides.eq(currentSlide).addClass("active");
+
+          indicators.removeClass("active");
+          indicators.eq(currentSlide).addClass("active");
+        }
+
+        function nextSlide() {
+          showSlide(currentSlide + 1);
+        }
+
+        function prevSlide() {
+          showSlide(currentSlide - 1);
+        }
+
+        function startSlider() {
+          slideInterval = setInterval(nextSlide, 5000);
+        }
+
+        function stopSlider() {
+          clearInterval(slideInterval);
+        }
+
+        // Initialize slider
+        startSlider();
+
+        // Manual navigation controls
+        $(".next-btn").click(function () {
+          stopSlider();
+          nextSlide();
+          startSlider();
+        });
+
+        $(".prev-btn").click(function () {
+          stopSlider();
+          prevSlide();
+          startSlider();
+        });
+
+        // Indicator click events
+        $(".indicator").click(function () {
+          const index = $(this).data("index");
+          stopSlider();
+          showSlide(index);
+          startSlider();
+        });
+
+        // Pause on hover
+        $(".slider-container").hover(
+          function () {
+            stopSlider();
+          },
+          function () {
+            startSlider();
+          }
+        );
+      });
+
+      // Modal form handling
+      document
+        .querySelector(".header-global-btn")
+        .addEventListener("click", function (e) {
+          e.preventDefault();
+          document.getElementById("quoteModal").style.display = "block";
+        });
+
+      document
+        .querySelector(".close-modal")
+        .addEventListener("click", function () {
+          document.getElementById("quoteModal").style.display = "none";
+        });
+
+      window.addEventListener("click", function (e) {
+        if (e.target == document.getElementById("quoteModal")) {
+          document.getElementById("quoteModal").style.display = "none";
+        }
+      });
+    </script>
+
+    <script>
+      $(document).ready(function () {
+        // Remove conflicting owlCarousel initialization if it exists
+        if (typeof $.fn.owlCarousel !== "undefined") {
+          $.fn.owlCarousel = undefined;
+        }
+
+        const slides = $(".slide");
+        const indicators = $(".indicator");
+        let currentSlide = 0;
+        let slideInterval;
+
+        function showSlide(index) {
+          // Handle wrap-around for continuous sliding
+          if (index >= slides.length) {
+            currentSlide = 0;
+          } else if (index < 0) {
+            currentSlide = slides.length - 1;
+          } else {
+            currentSlide = index;
+          }
+
+          slides.removeClass("active");
+          slides.eq(currentSlide).addClass("active");
+
+          indicators.removeClass("active");
+          indicators.eq(currentSlide).addClass("active");
+        }
+
+        function nextSlide() {
+          showSlide(currentSlide + 1);
+        }
+
+        function prevSlide() {
+          showSlide(currentSlide - 1);
+        }
+
+        function startSlider() {
+          slideInterval = setInterval(nextSlide, 5000);
+        }
+
+        function stopSlider() {
+          clearInterval(slideInterval);
+        }
+
+        // Initialize slider
+        startSlider();
+
+        // Manual navigation controls
+        $(".next-btn").click(function () {
+          stopSlider();
+          nextSlide();
+          startSlider();
+        });
+
+        $(".prev-btn").click(function () {
+          stopSlider();
+          prevSlide();
+          startSlider();
+        });
+
+        // Indicator click events
+        $(".indicator").click(function () {
+          const index = $(this).data("index");
+          stopSlider();
+          showSlide(index);
+          startSlider();
+        });
+
+        // Pause on hover
+        $(".slider-container").hover(
+          function () {
+            stopSlider();
+          },
+          function () {
+            startSlider();
+          }
+        );
+      });
+    </script>
+
+    <script>
+      // Update the header button to show modal instead of navigating
+      document
+        .querySelector(".header-global-btn")
+        .addEventListener("click", function (e) {
+          e.preventDefault();
+          document.getElementById("quoteModal").style.display = "block";
+        });
+
+      // Close modal when clicking X
+      document
+        .querySelector(".close-modal")
+        .addEventListener("click", function () {
+          document.getElementById("quoteModal").style.display = "none";
+        });
+
+      // Close modal when clicking outside
+      window.addEventListener("click", function (e) {
+        if (e.target == document.getElementById("quoteModal")) {
+          document.getElementById("quoteModal").style.display = "none";
+        }
+      });
+
+      // Modal form submission
+      document
+        .getElementById("modalContactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          // Get form values
+          const name = document.getElementById("modalName").value;
+          const email = document.getElementById("modalEmail").value;
+          const subject = document.getElementById("modalSubject").value;
+          const message = document.getElementById("modalMessage").value;
+
+          // Here you would typically send the data to a server
+          console.log("Modal form submitted:", {
+            name,
+            email,
+            subject,
+            message,
+          });
+
+          // Show success message
+          alert("Thank you for your message! We will get back to you soon.");
+
+          // Reset form and close modal
+          this.reset();
+          document.getElementById("quoteModal").style.display = "none";
+        });
+    </script>
+  </body>
+</html>
